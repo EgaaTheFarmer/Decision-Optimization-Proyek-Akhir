@@ -1,0 +1,17 @@
+{
+  "algoritma": "Gurobi (grid kecil)",
+  "n_fitur": 111,
+  "konfigurasi": {
+    "depth": 4,
+    "lr": 0.15,
+    "l2": 10,
+    "iterations": 800,
+    "acw": "Balanced"
+  },
+  "jumlah_konfigurasi": 243,
+  "pr_auc_validasi": 0.9960119106879544,
+  "pr_auc_test": 0.9913266609359311,
+  "detik_tahap1": 1918.7407635499994,
+  "detik_gurobi": 0.12060453699996287,
+  "detik_total": 1926.8491160429994
+}

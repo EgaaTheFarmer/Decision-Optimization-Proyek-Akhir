@@ -1,0 +1,26 @@
+{
+  "algoritma": "PSO",
+  "n_fitur": 111,
+  "konfigurasi": {
+    "depth": 6,
+    "lr": 0.08654497604192064,
+    "l2": 9.05,
+    "iterations": 725,
+    "acw": "Balanced"
+  },
+  "pr_auc_validasi": 0.9955871296824297,
+  "pr_auc_test": 0.9906608234178582,
+  "model_dilatih": 35,
+  "detik_pencarian": 418.95091819800007,
+  "detik_per_iterasi": {
+    "iter 0": 92.52922330199999,
+    "iter 1": 61.204092702000025,
+    "iter 2": 59.36227968700007,
+    "iter 3": 61.25411473899999,
+    "iter 4": 73.70511945499993,
+    "iter 5": 70.89231237800004
+  },
+  "detik_gurobi": 0.014640253000038683,
+  "detik_uji": 15.720553547000009,
+  "detik_total": 439.391176459
+}

@@ -1,0 +1,18 @@
+{
+  "algoritma": "Default",
+  "n_fitur": 111,
+  "konfigurasi": {
+    "depth": 6,
+    "lr": 0.067,
+    "l2": 3,
+    "iterations": 550,
+    "acw": "None"
+  },
+  "pr_auc_validasi": 0.9950678053764817,
+  "pr_auc_test": 0.9914516936122331,
+  "model_dilatih": 1,
+  "detik_pencarian": 24.629891381999983,
+  "detik_gurobi": 0.011778942999967512,
+  "detik_uji": 16.952710376000027,
+  "detik_total": 9462.586063035998
+}

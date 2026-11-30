@@ -1,0 +1,25 @@
+{
+  "algoritma": "Greedy",
+  "n_fitur": 111,
+  "konfigurasi": {
+    "depth": 8,
+    "lr": 0.045,
+    "l2": 3,
+    "iterations": 550,
+    "acw": "None"
+  },
+  "pr_auc_validasi": 0.9957542448950902,
+  "pr_auc_test": 0.9900176827924868,
+  "model_dilatih": 19,
+  "detik_pencarian": 558.3013397290001,
+  "detik_per_langkah": {
+    "1. depth": 63.53651363099999,
+    "2. lr": 134.148860545,
+    "3. l2": 133.85020098299992,
+    "4. iterations": 134.13024533299995,
+    "5. acw": 68.03908246799995
+  },
+  "detik_gurobi": 0.00829951200000778,
+  "detik_uji": 33.41810693100001,
+  "detik_total": 592.6183260800001
+}
